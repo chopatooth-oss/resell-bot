@@ -35,8 +35,8 @@
  },
  "seen": [],
  "history": {},
- "owner": null,
- "update_offset": 0,
+ "owner": "8738054324",
+ "update_offset": 366856594,
  "last_errors": [
   "ps5: 403 Client Error: Forbidden for url: https://www.bazaraki.com/ads/?q=ps5&ordering=newest",
   "ps4: 403 Client Error: Forbidden for url: https://www.bazaraki.com/ads/?q=ps4&ordering=newest",
