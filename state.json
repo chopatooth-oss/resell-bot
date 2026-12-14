@@ -1,0 +1,52 @@
+{
+ "settings": {
+  "max_price": 30,
+  "city": "limassol",
+  "min_discount": 35,
+  "paused": false
+ },
+ "categories": {
+  "самокаты": [
+   "scooter",
+   "самокат",
+   "xiaomi scooter"
+  ],
+  "велики": [
+   "bicycle",
+   "bike",
+   "велосипед"
+  ],
+  "игры": [
+   "ps5",
+   "ps4",
+   "playstation",
+   "nintendo switch",
+   "xbox"
+  ],
+  "кроссовки": [
+   "nike",
+   "jordan",
+   "adidas",
+   "sneakers"
+  ],
+  "lego": [
+   "lego"
+  ]
+ },
+ "seen": [],
+ "history": {},
+ "owner": null,
+ "update_offset": 0,
+ "last_errors": [
+  "ps5: 403 Client Error: Forbidden for url: https://www.bazaraki.com/ads/?q=ps5&ordering=newest",
+  "ps4: 403 Client Error: Forbidden for url: https://www.bazaraki.com/ads/?q=ps4&ordering=newest",
+  "playstation: 403 Client Error: Forbidden for url: https://www.bazaraki.com/ads/?q=playstation&ordering=newest",
+  "nintendo switch: 403 Client Error: Forbidden for url: https://www.bazaraki.com/ads/?q=nintendo+switch&ordering=newest",
+  "xbox: 403 Client Error: Forbidden for url: https://www.bazaraki.com/ads/?q=xbox&ordering=newest",
+  "nike: 403 Client Error: Forbidden for url: https://www.bazaraki.com/ads/?q=nike&ordering=newest",
+  "jordan: 403 Client Error: Forbidden for url: https://www.bazaraki.com/ads/?q=jordan&ordering=newest",
+  "adidas: 403 Client Error: Forbidden for url: https://www.bazaraki.com/ads/?q=adidas&ordering=newest",
+  "sneakers: 403 Client Error: Forbidden for url: https://www.bazaraki.com/ads/?q=sneakers&ordering=newest",
+  "lego: 403 Client Error: Forbidden for url: https://www.bazaraki.com/ads/?q=lego&ordering=newest"
+ ]
+}
